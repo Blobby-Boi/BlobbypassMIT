@@ -6,12 +6,13 @@
 - Step 1. You will need to download the [MIT AI2 Companion](https://play.google.com/store/apps/details?id=edu.mit.appinventor.aicompanion3) app from the Play Store. If it's blocked for you, this wont work — sorry!
 - Step 2. Download the BlobbypassPlus.aia file from this repository or click [this link](https://drive.google.com/uc?export=download&id=1PNHu_d8a-DXiWPeLaqVqYtljYPtEgS69).
 - Step 3. Go to MIT App Inventor using this url -> [code2.appinventor.mit.edu/](https://code2.appinventor.mit.edu/)
-- Step 4. You can now choose to either login with your school email so the project saves (recommended), or use a temporary guest account.
+- Step 4. Press "Continue Without an Account".
 - Step 5. In the dashboard, click the import button (it's the file icon on the right of the "+ New Project" button)
 - Step 6. Choose the .aia file from step 2
 - Step 7. Once you are in the project click the "Connect" button at the top of the screen and pick "App Inventor Companion"
 - Step 8. Open the MIT AI2 Companion app you downloaded in step 1 and type the 6 digit code the website gave you. Click "connect with code", and then wait about 20 seconds for the browser to load. **Do NOT press the button multiple times or it will break! Be patient.**
-- Step 9. That's it! You can close the app inventor tab now.
+- Step 9. Go back to the code tab and press project at the top of the screen and then "Save App to Companion". This makes it so you don't have to repeat the steps every time. In the future, just select the "BlobbypassPlus" app from the saved apps.
+- Step 10. That's it! You can close the app inventor tab now.
 #### What now?
 Essentially this is your standard, barebones web browser. You can have up to 6 tabs open at the same time, but it's not recommended since this eats up your RAM real fast. Also, the button on the right of the URL bar allows you to execute JS aka Bookmarklets so have fun with that ig
 #### "It says the webpage is not available!"
